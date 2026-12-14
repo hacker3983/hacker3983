@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Dujohn Drummond 👋
 
-<!--
-**hacker3983/hacker3983** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Software Engineer with 8+ years of hands-on programming experience, bridging low-level systems fundamentals (C/C++) with modern, production-grade backend development in Python.
+Currently focused on building reliable, well-tested REST APIs, designing relational database schemas, and shipping containerized backend services. Open to remote backend engineering roles.
 
-Here are some ideas to get you started:
+Core Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Backend & APIs: Python, FastAPI, RESTful API Design, Pydantic, JWT Authentication
+• Databases & ORMs: PostgreSQL, SQLite, SQLAlchemy, Database Migrations & Transactions
+• Testing & Quality: pytest, Unit & Integration Testing, Isolated Test Databases, Mocking/Dependency Overrides
+• Systems & Low-Level: C, C++, Linux/POSIX (termios), Data Structures & Memory Management
+• DevOps & Tools: Docker, Docker Compose, Git, GitHub Actions, Linux
+
+Featured Work & Content
+
+• YouTube (@thepcexpert9830): Live coding sessions, Python programming tutorials, and backend engineering walkthroughs.
+• Systems Foundations: Built custom data structures from scratch in C (dictle, list) and cross-platform audio/terminal utilities (maud-player, c-termios).
+
+Connect With Me
+
+• Email: dujohn.dev@gmail.com
+• LinkedIn: linkedin.com/in/dujohn-drummond-6334b2319
+• YouTube: @thepcexpert9830
