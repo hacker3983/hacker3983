@@ -1,4 +1,4 @@
-Hi, I'm Dujohn Drummond 👋
+# Hi, I'm Dujohn Drummond 👋
 
 Backend Software Engineer with 8+ years of hands-on programming experience, bridging low-level systems fundamentals (C/C++) with modern, production-grade backend development in Python.
 Currently focused on building reliable, well-tested REST APIs, designing relational database schemas, and shipping containerized backend services. Open to remote backend engineering roles.
